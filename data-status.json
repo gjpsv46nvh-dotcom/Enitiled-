@@ -19,7 +19,7 @@
       "status": "check_failed",
       "checked": "2026-12-24",
       "method": "automated",
-      "note": "https://www.servicesaustralia.gov.au/guide-to-australian-government-payments?context=22: The read operation timed out | https://www.servicesaustralia.gov.au/historical-versions-guide-to-australian-government-payments?context=22: The read operation timed out"
+      "note": "https://www.servicesaustralia.gov.au/guide-to-australian-government-payments?context=22: HTTP 403 Forbidden | https://www.servicesaustralia.gov.au/historical-versions-guide-to-australian-government-payments?context=22: HTTP 403 Forbidden"
     },
     {
       "id": "energy-gov-au",
@@ -29,7 +29,7 @@
       "status": "check_failed",
       "checked": "2026-12-24",
       "method": "automated",
-      "note": "https://www.energy.gov.au/rebates: The read operation timed out | https://www.energy.gov.au/households: The read operation timed out"
+      "note": "https://www.energy.gov.au/rebates: The read operation timed out | https://www.energy.gov.au/households: HTTP 403 Forbidden"
     },
     {
       "id": "tas-concessions",
@@ -59,7 +59,7 @@
       "status": "check_failed",
       "checked": "2026-12-24",
       "method": "automated",
-      "note": "https://www.housing.vic.gov.au/concessions: The read operation timed out | https://services.dffh.vic.gov.au/concessions-and-benefits: The read operation timed out"
+      "note": "https://www.housing.vic.gov.au/concessions: HTTP 403 Forbidden | https://services.dffh.vic.gov.au/concessions-and-benefits: HTTP 403 Forbidden"
     },
     {
       "id": "qld-concessions",
@@ -112,7 +112,7 @@
       "note": "https://nt.gov.au/community/concessions-and-payments: HTTP 403 Forbidden | https://nt.gov.au/community/concessions-and-payments/nt-concession-scheme: HTTP 403 Forbidden"
     }
   ],
-  "lastCheckAttempt": "2026-12-24T00:23:20+00:00",
+  "lastCheckAttempt": "2026-12-24T00:26:39+00:00",
   "lastSuccessfulCheck": "2026-09-28T20:28:15+00:00",
   "status": "review_required"
 }
